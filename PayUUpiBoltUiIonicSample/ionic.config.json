@@ -1,0 +1,7 @@
+{
+  "name": "PayUUpiBoltUiIonicSample",
+  "integrations": {
+    "cordova": {}
+  },
+  "type": "angular"
+}
